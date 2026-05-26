@@ -14,7 +14,7 @@ st.set_page_config(
 # ---------------------------------------------------
 model = pickle.load(
     open(
-        "models/decision_tree_model.pkl",
+        "decisiontree_classifier/models/decision_tree_model.pkl",
         "rb"
     )
 )
@@ -24,7 +24,7 @@ model = pickle.load(
 # ---------------------------------------------------
 scaler = pickle.load(
     open(
-        "models/scaler.pkl",
+        "decisiontree_classifier/models/scaler.pkl",
         "rb"
     )
 )
